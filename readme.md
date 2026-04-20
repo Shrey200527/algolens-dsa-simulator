@@ -1,4 +1,4 @@
-# AlgoLens — Algorithm Decision Simulator
+# AlgoLens - Algorithm Decision Simulator
 
 A DSA-based simulation platform that helps users understand **when to use which algorithm**, not just how algorithms work.
 
@@ -189,6 +189,7 @@ When to use which algorithm.
 
 ## Authors
 
-Advanced Data Structures Course Project
-
-AlgoLens Team
+- Shreya Ranjan
+- Shrushti Balode
+- Shivam Dubey
+- Piyush Singh
